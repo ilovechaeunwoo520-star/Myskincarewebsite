@@ -1,0 +1,8 @@
+.footer{
+    background-color: #202124;
+    padding: 40px;
+}
+.footer .copyright{
+    color: white;
+    text-align: center;
+}

@@ -1,0 +1,18 @@
+.small-containter{
+    max-width: 1080px;
+    margin: auto;
+    margin-top: 25px;
+    margin-bottom: 25px;
+
+}
+.title{
+    text-align: center;
+    font-size: 50px;
+}
+p{
+    text-align: center;
+}
+.para{
+    margin: 20px auto;
+    text-align: justify;
+}
